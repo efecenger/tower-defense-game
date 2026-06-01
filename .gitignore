@@ -1,0 +1,32 @@
+# Java build output
+out/
+bin/
+build/
+target/
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+# IDE / editor files
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Game runtime data generated on the player's computer
+users.csv
+scores.csv
+
+# Archives / backups
+*.zip
+*.rar
+*.7z
